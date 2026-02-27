@@ -13,9 +13,9 @@ Recurso: https://react.dev
 --- BACKEND ---
 [ASIGNADO A PERSONA B]
 Tecnología: Node.js
-Descripción: (Persona B: escribe una descripción breve)
-Nivel: (Persona B: Básico / Intermedio / Avanzado)
-Recurso: (Persona B: escribe una URL o nombre de recurso)
+Descripción: Entorn d'execució de JavaScript al servidor basat en V8
+Nivel: Intermedio
+Recurso: https://nodejs.org
 
 --- BASE DE DATOS ---
 [ASIGNADO A PERSONA C]
