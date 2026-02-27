@@ -20,6 +20,6 @@ Recurso: https://nodejs.org
 --- BASE DE DATOS ---
 [ASIGNADO A PERSONA C]
 Tecnología: MongoDB
-Descripción: (Persona C: escribe una descripción breve)
-Nivel: (Persona C: Básico / Intermedio / Avanzado)
-Recurso: (Persona C: escribe una URL o nombre de recurso)
+Descripción: Base de dades NoSQL orientada a documents amb esquema flexible
+Nivel: Básico
+Recurso: https://www.mongodb.com
