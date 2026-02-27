@@ -6,9 +6,9 @@ RESPONSABLE: (completar con el nombre del revisor)
 --- FRONTEND ---
 [ASIGNADO A PERSONA A]
 Tecnología: React
-Descripción: (Persona A: escribe una descripción breve)
-Nivel: (Persona A: Básico / Intermedio / Avanzado)
-Recurso: (Persona A: escribe una URL o nombre de recurso)
+Descripción: Biblioteca de JavaScript per construir interfícies d'usuari reactives
+Nivel: Intermedio
+Recurso: https://react.dev
 
 --- BACKEND ---
 [ASIGNADO A PERSONA B]
